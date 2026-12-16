@@ -1,6 +1,6 @@
 # Stok Yönetim Sistemi
 
-**IBM PC/XT sınıfı makineler (Intel 8088)** için metin kipinde çalışan bir
+**IBM PC (Intel 8088) ve üstü uyumlu makineler** için metin kipinde çalışan bir
 stok (envanter) yönetim programıdır. Tamamen 8088 assembly dilinde,
 [flat assembler (FASM)](https://flatassembler.net) için yazılmıştır.
 **MDA, CGA, Hercules, EGA, PGC, MCGA ve VGA** görüntü bağdaştırıcılarında
@@ -8,8 +8,10 @@ her zaman aynı siyah üzerine yeşil görünümle çalışır.
 
 ## Özellikler
 
-- DOS 2.0 veya üstü ve yaklaşık 128 KB RAM bulunan bir 8088 üzerinde çalışır;
-  yalnızca 8086/8088 komutlarını kullanır.
+- 8088 veya üstü işlemcili bir IBM PC ya da uyumlu makine, DOS 2.0 veya
+  üstü ve yaklaşık 128 KB RAM gerektirir. Yalnızca 8086/8088 komutlarını
+  kullandığından ilk IBM PC'de olduğu gibi PC/XT, PC/AT ve sonraki
+  makinelerde de çalışır.
 - Doğrudan metin belleğine yazar (bkz. [Görüntü bağdaştırıcıları](#görüntü-bağdaştırıcıları)).
 - Ürün koduna göre sıralı tutulan en fazla 1000 ürün.
 - Bölümler yalnızca F1-F10 işlev tuşlarıyla seçilir; ok tuşlu bir menü

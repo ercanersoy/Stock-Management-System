@@ -6,7 +6,7 @@
 ; This file written with Claude Opus 5.5 model.
 ;
 ; Version : 1.1
-; Target  : IBM PC/XT and compatibles, Intel 8088, DOS 2.0+, about 128 KB
+; Target  : IBM PC and later compatibles, Intel 8088+, DOS 2.0+, about 128 KB
 ;           MDA, CGA, Hercules, EGA, PGC, MCGA or VGA display adapter
 ; Build   : fasm STOCK.ASM STOCK.COM   (or "make" in the project directory)
 ; Files   : DATA.DAT  - item database (text)

@@ -1,15 +1,17 @@
 # Stock Management System
 
-A text-mode stock (inventory) management program for **IBM PC/XT class
-machines (Intel 8088)**, written entirely in 8088 assembly language for the
+A text-mode stock (inventory) management program for **the IBM PC (Intel
+8088) and later compatible machines**, written entirely in 8088 assembly language for the
 [flat assembler (FASM)](https://flatassembler.net). It runs on **MDA,
 CGA, Hercules, EGA, PGC, MCGA and VGA** display adapters, always with the
 same green on black look.
 
 ## Features
 
-- Runs on an 8088 with DOS 2.0 or later and about 128 KB of RAM; uses only
-  8086/8088 instructions.
+- Needs an IBM PC or compatible with an 8088 or later processor, DOS 2.0 or
+  later and about 128 KB of RAM. It uses only 8086/8088 instructions, so it
+  runs on the original IBM PC as well as on the PC/XT, PC/AT and later
+  machines.
 - Writes directly to the text buffer (see [Display adapters](#display-adapters)).
 - Up to 1000 items, kept sorted by item code.
 - Sections are selected with the function keys F1-F10 only - there is no
