@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Convert a Markdown file to a plain text file for reading on DOS.
+"""
+md2txt.py - Convert a Markdown file to a plain text file for reading on DOS.
+Copyright (c) 2026 Ercan Ersoy
+This file licensed by MIT License.
+
+This file written with Claude Opus 5.5 model.
 
 Supports the Markdown used in the README files of this project: headings,
 paragraphs, bullet lists, tables, fenced code blocks and the inline markup

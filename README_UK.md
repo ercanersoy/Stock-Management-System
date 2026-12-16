@@ -3,7 +3,7 @@
 A text-mode stock (inventory) management program for **IBM PC/XT class
 machines (Intel 8088)**, written entirely in 8088 assembly language for the
 [flat assembler (FASM)](https://flatassembler.net). It runs on **MDA,
-Hercules, CGA, EGA, PGC, MCGA and VGA** display adapters, always with the
+CGA, Hercules, EGA, PGC, MCGA and VGA** display adapters, always with the
 same green on black look.
 
 ## Features
@@ -157,7 +157,7 @@ repository):
 
 The text files are made from the `README_*.md` files by
 `tools/md2txt.py` (wrapped at 78 columns, CR/LF line endings), so they can
-be read on DOS with `TYPE` or `MORE`. `make clean` removes the built files.
+be read on DOS with `TYPE` or `MORE`. `make clean` removes the `bin` directory.
 
 On DOS the program alone can be built with FASM directly:
 
@@ -195,3 +195,5 @@ In DOSBox the adapter is chosen with `machine=` (`hercules`, `cga`, `ega`,
 ## Licence
 
 MIT licence - see [LICENSE](LICENSE).
+
+Copyright (c) 2026 Ercan Ersoy. Written with the Claude Opus 5.5 model.

@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; STRING.INC - String, number and string builder routines
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ;
 ; Strings are zero terminated and live in the program segment (DS = ES).
 ; ==========================================================================

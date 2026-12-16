@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; FILEIO.INC - Buffered text file input/output through DOS handles
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ;
 ; Only one file is open at a time; it shares io_buf for reading and writing.
 ; ==========================================================================

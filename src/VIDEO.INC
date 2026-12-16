@@ -1,7 +1,11 @@
 ; ==========================================================================
 ; VIDEO.INC - Display adapter detection and direct text buffer output
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
 ;
-; Supported adapters: MDA, Hercules, CGA, EGA, PGC, MCGA and VGA.
+; This file written with Claude Opus 5.5 model.
+;
+; Supported adapters: MDA, CGA, Hercules, EGA, PGC, MCGA and VGA.
 ; Monochrome displays run in mode 7 (B000:0000) with the MDA attributes,
 ; colour displays in mode 3 (B800:0000) with the same green on black look.
 ; On a CGA every write waits for the horizontal retrace to avoid "snow".

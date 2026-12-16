@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; DATA.INC - Initialised data: strings, tables, forms and settings
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ; ==========================================================================
 
 ; --- File names -----------------------------------------------------------
@@ -229,7 +233,7 @@ str_mode_mono   db      '07h  80x25 monochrome, B000:0000', 0
 str_mode_color  db      '03h  80x25 colour, B800:0000', 0
 str_snow_on     db      'On (writes wait for the retrace)', 0
 str_snow_off    db      'Not needed', 0
-hint_display    db      'Supported: MDA, Hercules, CGA, EGA, PGC, MCGA and VGA.', 0
+hint_display    db      'Supported: MDA, CGA, Hercules, EGA, PGC, MCGA and VGA.', 0
                 db      'Esc: back to the menu', 0
                 db      0
 
@@ -259,7 +263,7 @@ err_lowstock    db      'Invalid low stock level. Use 0-65535.', 0
 ; --- Help / About ---------------------------------------------------------
 ; Lines starting with byte 1 are drawn highlighted.
 help_text       db      1, 'STOCK MANAGEMENT SYSTEM  Version 1.1', 0
-                db      'For IBM PC/XT compatibles (8088): MDA, Hercules, CGA, EGA, PGC, MCGA, VGA.', 0
+                db      'For IBM PC/XT compatibles (8088): MDA, CGA, Hercules, EGA, PGC, MCGA, VGA.', 0
                 db      'Copyright (c) 2026 Ercan Ersoy. Released under the MIT License.', 0
                 db      ' ', 0
                 db      1, 'KEYS', 0

@@ -3,7 +3,7 @@
 **IBM PC/XT sınıfı makineler (Intel 8088)** için metin kipinde çalışan bir
 stok (envanter) yönetim programıdır. Tamamen 8088 assembly dilinde,
 [flat assembler (FASM)](https://flatassembler.net) için yazılmıştır.
-**MDA, Hercules, CGA, EGA, PGC, MCGA ve VGA** görüntü bağdaştırıcılarında
+**MDA, CGA, Hercules, EGA, PGC, MCGA ve VGA** görüntü bağdaştırıcılarında
 her zaman aynı siyah üzerine yeşil görünümle çalışır.
 
 ## Özellikler
@@ -159,7 +159,7 @@ Bu komut `bin` dizininde (depoda saklanmaz) şunları oluşturur:
 Metin dosyaları `README_*.md` dosyalarından `tools/md2txt.py` ile üretilir
 (78 sütunda kaydırılır, CR/LF satır sonları); böylece DOS'ta `TYPE` veya
 `MORE` ile okunabilir. `READMETR.TXT` dosyasındaki Türkçe harfler için
-CP857 kod sayfası gerekir. `make clean` derlenen dosyaları siler.
+CP857 kod sayfası gerekir. `make clean` `bin` dizinini siler.
 
 DOS'ta yalnızca program doğrudan FASM ile derlenebilir:
 
@@ -197,3 +197,5 @@ DOSBox'ta bağdaştırıcı `machine=` ile seçilir (`hercules`, `cga`, `ega`,
 ## Lisans
 
 MIT - bkz. [LICENSE](LICENSE).
+
+Telif hakkı (c) 2026 Ercan Ersoy. Claude Opus 5.5 modeli ile yazılmıştır.

@@ -1,3 +1,9 @@
+# Makefile - Stock Management System
+# Copyright (c) 2026 Ercan Ersoy
+# This file licensed by MIT License.
+#
+# This file written with Claude Opus 5.5 model.
+#
 # Builds STOCK.COM with the flat assembler (https://flatassembler.net)
 # and the plain text documentation with tools/md2txt.py (Python 3)
 FASM ?= fasm
@@ -23,6 +29,6 @@ bin/READMETR.TXT: README_TR.md $(MD2TXT)
 	$(PYTHON) $(MD2TXT) -e cp857 $< $@
 
 clean:
-	rm -f bin/STOCK.COM bin/READMEUS.TXT bin/READMEUK.TXT bin/READMETR.TXT
+	rm -rf bin/
 
 .PHONY: all clean

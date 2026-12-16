@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; DB.INC - In-memory stock database and DATA.DAT load/save
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ;
 ; Records are kept in their own DOS memory block (rec_seg), sorted by item
 ; code, REC_SIZE bytes each. The rest of the program works on copies of

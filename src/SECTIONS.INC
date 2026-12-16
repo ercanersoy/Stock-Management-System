@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; SECTIONS.INC - The program sections selected with F1..F8
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ;
 ; Every section draws its own screen and runs until a section key is
 ; pressed. It returns the next section (SEC_xxx or SEC_EXIT) in AL.

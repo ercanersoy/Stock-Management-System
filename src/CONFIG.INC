@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; CONFIG.INC - STOCK.CFG load/save
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ;
 ; STOCK.CFG is a plain text file with KEY=VALUE lines. Empty lines and lines
 ; starting with ';' or '#' are comments. Recognised keys:

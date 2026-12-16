@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; CONST.INC - Constants, record layout and helper macros
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ; ==========================================================================
 
 ; --- Program limits -------------------------------------------------------

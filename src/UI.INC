@@ -1,5 +1,9 @@
 ; ==========================================================================
 ; UI.INC - Screen frame, message line, keyboard and the form engine
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ; ==========================================================================
 
 ; --------------------------------------------------------------------------

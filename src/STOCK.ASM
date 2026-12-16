@@ -1,13 +1,15 @@
 ; ==========================================================================
 ; STOCK.ASM - Stock Management System
+; Copyright (c) 2026 Ercan Ersoy
+; This file licensed by MIT License.
+;
+; This file written with Claude Opus 5.5 model.
 ;
 ; Target  : IBM PC/XT and compatibles, Intel 8088, DOS 2.0+
-;           MDA, Hercules, CGA, EGA, PGC, MCGA or VGA display adapter
+;           MDA, CGA, Hercules, EGA, PGC, MCGA or VGA display adapter
 ; Build   : fasm STOCK.ASM STOCK.COM
 ; Files   : DATA.DAT  - item database (text)
 ;           STOCK.CFG - configuration (text)
-;
-; Copyright (c) 2026 Ercan Ersoy. Released under the MIT License.
 ; ==========================================================================
 
         format  binary as 'COM'
