@@ -5,11 +5,14 @@
 ;
 ; This file written with Claude Opus 5.5 model.
 ;
-; Target  : IBM PC/XT and compatibles, Intel 8088, DOS 2.0+
+; Version : 1.1
+; Target  : IBM PC/XT and compatibles, Intel 8088, DOS 2.0+, about 128 KB
 ;           MDA, CGA, Hercules, EGA, PGC, MCGA or VGA display adapter
-; Build   : fasm STOCK.ASM STOCK.COM
+; Build   : fasm STOCK.ASM STOCK.COM   (or "make" in the project directory)
 ; Files   : DATA.DAT  - item database (text)
+;           DATA.BAK  - backup of the database (text)
 ;           STOCK.CFG - configuration (text)
+;           STOCK.$$$ - temporary file used while saving
 ; ==========================================================================
 
         format  binary as 'COM'

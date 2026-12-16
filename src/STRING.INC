@@ -1,5 +1,5 @@
 ; ==========================================================================
-; STRING.INC - String, number and string builder routines
+; STRING.INC - String, number (16 and 64 bit) and string builder routines
 ; Copyright (c) 2026 Ercan Ersoy
 ; This file licensed by MIT License.
 ;

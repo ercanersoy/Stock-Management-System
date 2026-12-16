@@ -11,7 +11,9 @@
 ;
 ; DATA.DAT is a plain text file, one item per line:
 ;       CODE;NAME;QUANTITY;UNIT;PRICE
-; Empty lines and lines starting with '#' are ignored.
+; Empty lines and lines starting with '#' are ignored. Invalid, duplicate
+; and too long lines (and lines beyond MAX_RECS items) are skipped and
+; counted; the first save after that keeps the old file as DATA.BAK.
 ; ==========================================================================
 
 ; --------------------------------------------------------------------------

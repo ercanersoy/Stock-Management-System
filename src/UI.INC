@@ -1,5 +1,6 @@
 ; ==========================================================================
-; UI.INC - Screen frame, message line, keyboard and the form engine
+; UI.INC - Screen frame, message line, keyboard, Y/N questions, sub-menus
+;          and the form engine
 ; Copyright (c) 2026 Ercan Ersoy
 ; This file licensed by MIT License.
 ;
@@ -470,8 +471,9 @@ clear_form:
 
 ; --------------------------------------------------------------------------
 ; edit_form - Let the user fill in a form
-;   Enter / Tab  : next field (Enter on the last field submits the form)
-;   Shift+Tab    : previous field
+;   Enter / Tab  : next field (Enter on the last field submits the form,
+;                  Tab wraps to the first field)
+;   Shift+Tab    : previous field (wraps to the last field)
 ;   Backspace    : delete the last character
 ;   Esc          : cancel
 ; In:  SI = form, AL = index of the first field to edit

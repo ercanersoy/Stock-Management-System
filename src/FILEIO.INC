@@ -6,6 +6,7 @@
 ; This file written with Claude Opus 5.5 model.
 ;
 ; Only one file is open at a time; it shares io_buf for reading and writing.
+; Files are saved through STOCK.$$$ (see fcreate_tmp and fcommit_tmp).
 ; ==========================================================================
 
 ; --------------------------------------------------------------------------
