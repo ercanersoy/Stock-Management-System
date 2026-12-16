@@ -343,7 +343,7 @@ collect_matches:
         pop     di si cx bx ax
         ret
 
-; draw_columns - Draw one result row from five strings
+; draw_columns - Draw one result row from six strings
 ; In:  SI = code, name, quantity, unit, price, note (six strings in a row)
 ;      DH = row, AH = attribute
 draw_columns:

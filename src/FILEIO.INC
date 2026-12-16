@@ -2,6 +2,7 @@
 ; FILEIO.INC - Buffered text file input/output through DOS handles
 ;
 ; Only one file is open at a time; it shares io_buf for reading and writing.
+; Files are saved through STOCK.$$$ (see fcreate_tmp and fcommit_tmp).
 ; ==========================================================================
 
 ; --------------------------------------------------------------------------

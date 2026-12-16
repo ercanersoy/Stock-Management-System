@@ -3,10 +3,14 @@
 ;
 ; STOCK.CFG is a plain text file with KEY=VALUE lines. Empty lines and lines
 ; starting with ';' or '#' are comments. Recognised keys:
-;       COMPANY   company name shown in the title bar
+;       COMPANY   company name shown in the title bar (max 30 characters)
 ;       LOWSTOCK  items with quantity at or below this level are flagged
+;                 (0-65535)
 ;       CONFIRM   YES/NO - ask before deleting an item
 ;       AUTOSAVE  YES/NO - write DATA.DAT after every change
+; Keys are not case sensitive, spaces around keys and values are removed.
+; For YES/NO only the first character counts (Y or 1 = yes, N or 0 = no).
+; Unknown keys and invalid values are ignored (the defaults stay).
 ; ==========================================================================
 
 L_COMPANY       = 30                    ; company name length
