@@ -25,7 +25,7 @@ same green on black look.
 | F3  | Update  | Loads an item by code and edits it. A quantity of `+n` or `-n` adds or removes stock (the result must stay within 0-65535), an empty quantity keeps the current one; changing the code re-sorts the item. |
 | F4  | Delete  | Finds an item by code, shows it and deletes it (optionally after a Y/N confirmation). |
 | F5  | Config  | Edits the settings stored in `STOCK.CFG`: company name, low stock level, confirm deletes, autosave. |
-| F6  | Help    | Key summary, file overview and About information (version 1.1). |
+| F6  | Help    | Key summary, file overview and About information (version 0.1). |
 | F7  | Report  | Sub-menu: **1** low stock items, **2** out of stock items, **3** stock value (number of items, total quantity, total value = quantity x unit price summed over all items, number of low and out of stock items). Lists page with PgUp/PgDn, Esc returns to the menu. |
 | F8  | Tools   | Sub-menu: **1** reload `DATA.DAT` from disk (with a Y/N question only if there are unsaved changes), **2** back up the database to `DATA.BAK`, **3** display adapter information (adapter, monitor, text mode, CGA snow suppression, video mode at start-up). |
 | F9  | Save    | Writes `DATA.DAT` immediately. |

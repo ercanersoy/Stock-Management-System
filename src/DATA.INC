@@ -262,7 +262,7 @@ err_lowstock    db      'Invalid low stock level. Use 0-65535.', 0
 
 ; --- Help / About ---------------------------------------------------------
 ; Lines starting with byte 1 are drawn highlighted.
-help_text       db      1, 'STOCK MANAGEMENT SYSTEM  Version 1.1', 0
+help_text       db      1, 'STOCK MANAGEMENT SYSTEM  Version 0.1', 0
                 db      'For IBM PC and later: MDA, CGA, Hercules, EGA, PGC, MCGA, VGA.', 0
                 db      'Copyright (c) 2026 Ercan Ersoy. Released under the MIT License.', 0
                 db      ' ', 0

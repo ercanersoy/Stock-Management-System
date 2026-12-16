@@ -25,7 +25,7 @@ her zaman aynı siyah üzerine yeşil görünümle çalışır.
 | F3  | Update  | Bir ürünü koduyla yükler ve düzenler. `+n` veya `-n` biçimindeki bir miktar stoğa ekler veya stoktan düşer (sonuç 0-65535 aralığında kalmalıdır), boş bırakılan miktar mevcut değeri korur; kodun değiştirilmesi ürünü yeniden sıralar. |
 | F4  | Delete  | Bir ürünü koduyla bulur, gösterir ve siler (isteğe bağlı olarak bir Y/N onayından sonra). |
 | F5  | Config  | `STOCK.CFG` dosyasında saklanan ayarları düzenler: şirket adı, düşük stok düzeyi, silme onayı, otomatik kayıt. |
-| F6  | Help    | Tuş özeti, dosyalara genel bakış ve program hakkında bilgi (sürüm 1.1). |
+| F6  | Help    | Tuş özeti, dosyalara genel bakış ve program hakkında bilgi (sürüm 0.1). |
 | F7  | Report  | Alt menü: **1** stoğu azalan ürünler, **2** stoğu tükenen ürünler, **3** stok değeri (ürün sayısı, toplam miktar, tüm ürünler için miktar x birim fiyat toplamı olan toplam değer, stoğu azalan ve tükenen ürün sayıları). Listelerde PgUp/PgDn ile sayfa çevrilir, Esc menüye döner. |
 | F8  | Tools   | Alt menü: **1** `DATA.DAT` dosyasını diskten yeniden yükler (yalnızca kaydedilmemiş değişiklikler varsa Y/N sorusu sorar), **2** veritabanını `DATA.BAK` dosyasına yedekler, **3** görüntü bağdaştırıcısı bilgileri (bağdaştırıcı, monitör, metin kipi, CGA kar önleme, başlangıçtaki görüntü kipi). |
 | F9  | Save    | `DATA.DAT` dosyasını hemen yazar. |
