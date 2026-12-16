@@ -1,7 +1,7 @@
 # Stock Management System
 
-A text-mode stock (inventory) management program for **the IBM PC (Intel
-8088) and later compatible machines**, written entirely in 8088 assembly language for the
+A text-mode stock (inventory) management program for **the IBM PC and
+later compatible machines**, written entirely in 8088 assembly language for the
 [flat assembler (FASM)](https://flatassembler.net). It runs on **MDA,
 CGA, Hercules, EGA, PGC, MCGA and VGA** display adapters, always with the
 same green on black look.

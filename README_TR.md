@@ -1,6 +1,6 @@
 # Stok Yönetim Sistemi
 
-**IBM PC (Intel 8088) ve üstü uyumlu makineler** için metin kipinde çalışan bir
+**IBM PC ve üstü uyumlu makineler** için metin kipinde çalışan bir
 stok (envanter) yönetim programıdır. Tamamen 8088 assembly dilinde,
 [flat assembler (FASM)](https://flatassembler.net) için yazılmıştır.
 **MDA, CGA, Hercules, EGA, PGC, MCGA ve VGA** görüntü bağdaştırıcılarında
