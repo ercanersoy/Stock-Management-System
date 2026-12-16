@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; DB.INC - In-memory stock database and DATA.DAT load/save
 ;
+; Written with Claude Code (Anthropic).
+;
 ; Records are kept in their own DOS memory block (rec_seg), sorted by item
 ; code, REC_SIZE bytes each. The rest of the program works on copies of
 ; records held in the program segment.

@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; VIDEO.INC - Display adapter detection and direct text buffer output
 ;
+; Written with Claude Code (Anthropic).
+;
 ; Supported adapters: MDA, Hercules, CGA, EGA, PGC, MCGA and VGA.
 ; Monochrome displays run in mode 7 (B000:0000) with the MDA attributes,
 ; colour displays in mode 3 (B800:0000) with the same green on black look.

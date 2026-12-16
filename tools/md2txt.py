@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Written with Claude Code (Anthropic).
 """Convert a Markdown file to a plain text file for reading on DOS.
 
 Supports the Markdown used in the README files of this project: headings,

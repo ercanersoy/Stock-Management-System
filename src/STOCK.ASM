@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; STOCK.ASM - Stock Management System
 ;
+; Written with Claude Code (Anthropic).
+;
 ; Version : 1.1
 ; Target  : IBM PC/XT and compatibles, Intel 8088, DOS 2.0+, about 128 KB
 ;           MDA, Hercules, CGA, EGA, PGC, MCGA or VGA display adapter

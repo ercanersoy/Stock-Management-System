@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; CONFIG.INC - STOCK.CFG load/save
 ;
+; Written with Claude Code (Anthropic).
+;
 ; STOCK.CFG is a plain text file with KEY=VALUE lines. Empty lines and lines
 ; starting with ';' or '#' are comments. Recognised keys:
 ;       COMPANY   company name shown in the title bar (max 30 characters)

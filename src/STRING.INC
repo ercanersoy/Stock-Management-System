@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; STRING.INC - String, number (16 and 64 bit) and string builder routines
 ;
+; Written with Claude Code (Anthropic).
+;
 ; Strings are zero terminated and live in the program segment (DS = ES).
 ; ==========================================================================
 

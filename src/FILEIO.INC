@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; FILEIO.INC - Buffered text file input/output through DOS handles
 ;
+; Written with Claude Code (Anthropic).
+;
 ; Only one file is open at a time; it shares io_buf for reading and writing.
 ; Files are saved through STOCK.$$$ (see fcreate_tmp and fcommit_tmp).
 ; ==========================================================================

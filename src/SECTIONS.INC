@@ -1,6 +1,8 @@
 ; ==========================================================================
 ; SECTIONS.INC - The program sections selected with F1..F8
 ;
+; Written with Claude Code (Anthropic).
+;
 ; Every section draws its own screen and runs until a section key is
 ; pressed. It returns the next section (SEC_xxx or SEC_EXIT) in AL.
 ; ==========================================================================

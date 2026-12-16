@@ -1,5 +1,6 @@
 # Builds STOCK.COM with the flat assembler (https://flatassembler.net)
 # and the plain text documentation with tools/md2txt.py (Python 3)
+# Written with Claude Code (Anthropic).
 FASM ?= fasm
 PYTHON ?= python3
 MD2TXT = tools/md2txt.py
